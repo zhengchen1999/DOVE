@@ -25,6 +25,7 @@
 
 #### 🔥🔥🔥 News
 
+- **2026-10-24:** Check out [VSREval](https://github.com/Shundi-Wu/VSREval), an easy-to-use video super-resolution evaluation toolkit supporting PSNR, SSIM, LPIPS, DISTS, MUSIQ, CLIP-IQA, NIQE, MANIQA, DOVER, FasterVQA, and eWarp. 🛠️🛠️🛠️
 - **2026-10-20:** Released a unified [metric evaluation script](#metric-evaluation) with setup instructions and testing commands, including DOVER and eWarp.
 - **2025-12-11:**  Released the [DOVE Stage-1 weight](https://drive.google.com/file/d/1JgoF8XMJ50ora32GTjAhsFQZx48vwUDR/view?usp=drive_link) to facilitate training. 📦📦📦
 - **2025-10-12:**  Training code and the [HQ-VSR](https://drive.google.com/file/d/1a4-n8WpV8rJar5qOFJ0GyivhZCv5bCQD/view?usp=sharing) dataset have been released. 🚀🚀🚀
