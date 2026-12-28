@@ -8,18 +8,20 @@
 [Zheng Chen](https://zhengchen1999.github.io/), [Zichen Zou](https://github.com/zzctmd), [Kewei Zhang](), [Xiongfei Su](https://ieeexplore.ieee.org/author/37086348852), [Xin Yuan](https://en.westlake.edu.cn/faculty/xin-yuan.html), [Yong Guo](https://www.guoyongcs.com/), and [Yulun Zhang](http://yulunzhang.com/), "DOVE: Efficient One-Step Diffusion Model for Real-World Video Super-Resolution", NeurIPS 2025
 
 <div>
-<a href="https://github.com/zhengchen1999/DOVE/releases" style="text-decoration: none;">
-<img src="https://img.shields.io/github/downloads/zhengchen1999/DOVE/total?color=green&style=flat&cacheSeconds=3600&v=2">
-</a>
 <a href="https://visitor-badge.laobi.icu/badge?page_id=zhengchen1999/DOVE" style="text-decoration: none;">
 <img src="https://visitor-badge.laobi.icu/badge?page_id=zhengchen1999/DOVE">
-</a>
+</a><br>
 <a href="https://github.com/zhengchen1999/DOVE/stargazers" style="text-decoration: none;">
 <img src="https://img.shields.io/github/stars/zhengchen1999/DOVE?style=social&cacheSeconds=3600&v=2">
 </a>
 </div>
 
 [[paper](https://openreview.net/pdf?id=DkJImu7t3A)] [[project](https://zheng-chen.cn/DOVE)] [[arXiv](https://arxiv.org/abs/2505.16239)] [[supplementary material](https://github.com/zhengchen1999/DOVE/releases/download/v1/Supplementary_Material.pdf)] [[dataset](https://drive.google.com/drive/folders/1e7CyNzfJBa2saWvPr2HI2q_FJhLIc-Ww?usp=drive_link)] [[pretrained models](https://drive.google.com/drive/folders/1wj9jY0fn6prSWJ7BjJOXfxC0bs8skKbQ?usp=sharing)]
+
+
+![Model downloads · 4,095](https://img.shields.io/badge/Model%20downloads-4%2C095-087F76)<br>
+[![Supplement downloads](https://img.shields.io/github/downloads/zhengchen1999/DOVE/v1/Supplementary_Material.pdf?displayAssetName=false&label=Supplement%20downloads&color=3674A7)](https://github.com/zhengchen1999/DOVE/releases/tag/v1)<br>
+[![Papers with Code · RealVSR ×4 PSNR · #1 of 6](https://img.shields.io/badge/Papers%20with%20Code%20%C2%B7%20RealVSR%20%C3%974%20PSNR-%231%20of%206-405D91)](https://paperswithcode.co/benchmark/realvsr-4x-restoration-dove-protocol?task=video-super-resolution&eval=12356)
 
 
 
