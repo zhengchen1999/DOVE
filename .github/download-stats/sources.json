@@ -1,0 +1,38 @@
+{
+  "project": "DOVE",
+  "baseline": "2026-12-28",
+  "pages": [
+    {
+      "url": "https://huggingface.co/ZhengChen1999/DOVE",
+      "model": "DOVE",
+      "kind": "Original weights",
+      "initial": {
+        "downloads": 604
+      }
+    },
+    {
+      "url": "https://huggingface.co/datasets/roll-ai/DOVE",
+      "model": "DOVE (dataset mirror)",
+      "kind": "Original weights",
+      "initial": {
+        "downloads": 3471
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/Chigland/DOVE-self",
+      "model": "DOVE-self",
+      "kind": "Original weights",
+      "initial": {
+        "downloads": 19
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/tszssong/TASV_trained_DOVE",
+      "model": "TASV_trained_DOVE",
+      "kind": "Same architecture",
+      "initial": {
+        "downloads": 1
+      }
+    }
+  ]
+}
