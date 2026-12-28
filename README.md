@@ -19,7 +19,7 @@
 [[paper](https://openreview.net/pdf?id=DkJImu7t3A)] [[project](https://zheng-chen.cn/DOVE)] [[arXiv](https://arxiv.org/abs/2505.16239)] [[supplementary material](https://github.com/zhengchen1999/DOVE/releases/download/v1/Supplementary_Material.pdf)] [[dataset](https://drive.google.com/drive/folders/1e7CyNzfJBa2saWvPr2HI2q_FJhLIc-Ww?usp=drive_link)] [[pretrained models](https://drive.google.com/drive/folders/1wj9jY0fn6prSWJ7BjJOXfxC0bs8skKbQ?usp=sharing)]
 
 
-![Model downloads · 4,095](https://img.shields.io/badge/Model%20downloads-4%2C095-087F76)<br>
+[![Model downloads · 4,095](https://img.shields.io/badge/Model%20downloads-4%2C095-087F76)](https://github.com/zhengchen1999/DOVE#models "Download pretrained models")<br>
 [![Supplement downloads](https://img.shields.io/github/downloads/zhengchen1999/DOVE/v1/Supplementary_Material.pdf?displayAssetName=false&label=Supplement%20downloads&color=3674A7)](https://github.com/zhengchen1999/DOVE/releases/tag/v1)<br>
 [![Papers with Code · RealVSR ×4 PSNR · #1 of 6](https://img.shields.io/badge/Papers%20with%20Code%20%C2%B7%20RealVSR%20%C3%974%20PSNR-%231%20of%206-405D91)](https://paperswithcode.co/benchmark/realvsr-4x-restoration-dove-protocol?task=video-super-resolution&eval=12356)
 
