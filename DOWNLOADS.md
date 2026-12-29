@@ -6,7 +6,7 @@ Only tracked pages with more than 1,000 downloads are included. Select a model t
 
 | Model | Source | Downloads | Last verified |
 | --- | --- | ---: | --- |
-| [DOVE (dataset mirror)](https://huggingface.co/datasets/roll-ai/DOVE) | Hugging Face | 3,471 | 2026-12-28 |
+| [DOVE (dataset mirror)](https://huggingface.co/datasets/roll-ai/DOVE) | Hugging Face | 3,471 | 2026-12-29 |
 | **Total** | | **3,471** | |
 
 The roll-ai mirror hosts DOVE weights in a Hugging Face dataset repository. Its all-time download count differs from the monthly count shown on the page.
