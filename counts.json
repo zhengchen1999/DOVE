@@ -2,25 +2,25 @@
   "project": "DOVE",
   "pages": {
     "https://huggingface.co/ZhengChen1999/DOVE": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "counts": {
-        "downloads": 607
+        "downloads": 613
       }
     },
     "https://huggingface.co/datasets/roll-ai/DOVE": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "counts": {
-        "downloads": 3472
+        "downloads": 3476
       }
     },
     "https://modelscope.cn/models/Chigland/DOVE-self": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "counts": {
         "downloads": 24
       }
     },
     "https://modelscope.cn/models/tszssong/TASV_trained_DOVE": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "counts": {
         "downloads": 1
       }
