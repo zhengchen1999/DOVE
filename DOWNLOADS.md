@@ -1,13 +1,13 @@
 # DOVE model downloads
 
-**3,490 downloads** · [Back to DOVE](https://github.com/zhengchen1999/DOVE)
+**3,493 downloads** · [Back to DOVE](https://github.com/zhengchen1999/DOVE)
 
 Only tracked pages with more than 1,000 downloads are included. Select a model to open its release page.
 
 | Model | Source | Downloads | Last verified |
 | --- | --- | ---: | --- |
-| [DOVE (dataset mirror)](https://huggingface.co/datasets/roll-ai/DOVE) | Hugging Face | 3,490 | 2027-01-01 |
-| **Total** | | **3,490** | |
+| [DOVE (dataset mirror)](https://huggingface.co/datasets/roll-ai/DOVE) | Hugging Face | 3,493 | 2027-01-02 |
+| **Total** | | **3,493** | |
 
 The roll-ai mirror hosts DOVE weights in a Hugging Face dataset repository. Its all-time download count differs from the monthly count shown on the page.
 
